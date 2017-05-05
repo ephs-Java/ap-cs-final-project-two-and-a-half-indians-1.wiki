@@ -1,1 +1,1 @@
-Welcome to the ap-cs-final-project-two-and-a-half-indians-1 wiki!
+Welcome to the homepage for the Two and a Half Indians, an AP Java Project group comprised of Stefan, Varun, and Ashwin
