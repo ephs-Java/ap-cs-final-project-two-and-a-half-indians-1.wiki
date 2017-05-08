@@ -2,3 +2,5 @@
 Inspired by Michael Neeuw and utilizing <https://magicmirror.builders/>
 
 Group members: Stefan Wenc, Ashwin Senthilkumar, and Varun Kamath
+
+![concept](https://magicmirror.builders/img/explode.jpg)
